@@ -1,0 +1,56 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Create a [group](https://support.zoom.us/hc/en-us/articles/204519819-Group-Management-) under an account.   You can add a maximum of 100 groups in one account per day. If you go over, you will get an error. You can add a maximum of 5000 groups in one account.  **Prerequisite**: Pro or higher account.\u003cbr\u003e **Scopes**: `group:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "group_create"
+  },
+  {
+    "description": "Delete a [group](https://support.zoom.us/hc/en-us/articles/204519819-Group-Management-).  **Prerequisite**: Pro, Business, or Education account\u003cbr\u003e **Scopes**: `group:write:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "group_delete"
+  },
+  {
+    "description": "List [IM directory groups](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management).\u003cbr\u003e\u003cbr\u003e **Scopes**: `imgroup:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "im_groups"
+  },
+  {
+    "description": "Create an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management) under your account.\u003cbr\u003e\u003cbr\u003e **Scopes**: `imgroup:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "im_group_create"
+  },
+  {
+    "description": "Delete an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management) under your account.\u003cbr\u003e\u003cbr\u003e Scopes: `imgroup:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "im_group_delete"
+  },
+  {
+    "description": "Retrieve an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management) under your account.\u003cbr\u003e\u003cbr\u003e Scopes: `imgroup:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "im_group"
+  },
+  {
+    "description": "Update an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management) under your account.\u003cbr\u003e\u003cbr\u003e **Scopes**: `imgroup:write:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "im_group_update"
+  },
+  {
+    "description": "List the members of an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management).\u003cbr\u003e\u003cbr\u003e **Scope:** `imgroup:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "im_group_members"
+  },
+  {
+    "description": "Add members to an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management) under an account.\u003cbr\u003e\u003cbr\u003e **Scope:** `imgroup:write:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "im_group_members_create"
+  },
+  {
+    "description": "Delete a member from an [IM directory group](https://support.zoom.us/hc/en-us/articles/203749815-IM-Management) under an account.\u003cbr\u003e\u003cbr\u003e Scopes: `imgroup:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "im_group_members_delete"
+  }
+]
+}

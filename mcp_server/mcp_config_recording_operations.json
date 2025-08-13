@@ -1,0 +1,76 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "List [Cloud Recordings](https://support.zoom.us/hc/en-us/articles/203741855-Cloud-Recording) available on an Account.  \u003e To access a password protected cloud recording, add an \"access_token\" parameter to the download URL and provide [JWT](https://marketplace.zoom.us/docs/guides/getting-started/app-types/create-jwt-app) as the value of the \"access_token\". \u003cbr\u003e **Prerequisites**:\u003cbr\u003e * A Pro or a higher paid plan with Cloud Recording option enabled.\u003cbr\u003e **Scopes**: `recording:read:admin` or `account:read:admin`  If the scope `recording:read:admin` is used, the Account ID of the Account must be provided in the `accountId` path parameter to list recordings that belong to the Account. This scope only works for sub accounts.   To list recordings of a master account, the scope must be `account:read:admin` and the value of `accountId` should be `me`.\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e",
+    "name": "get_account_cloud_recording"
+  },
+  {
+    "description": "Delete all recording files of a meeting.\u003cbr\u003e\u003cbr\u003e  **Scopes:** `recording:write:admin` `recording:write`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e **Prerequisites**: * Cloud Recording should be enabled on the user\u0027s account.\u003cbr\u003e",
+    "name": "recording_delete"
+  },
+  {
+    "description": "Get all the [recordings](https://support.zoom.us/hc/en-us/articles/203741855-Cloud-Recording#h_7420acb5-1897-4061-87b4-5b76e99c03b4) from a meeting or Webinar instance.\u003cbr\u003e\u003cbr\u003e The recording files can be downloaded via the `download_url` property listed in the response.  \u003e To access a password protected cloud recording, add an \"access_token\" parameter to the download URL and provide OAuth access token or [JWT](https://marketplace.zoom.us/docs/guides/getting-started/app-types/create-jwt-app) as the value of the \"access_token\". \u003cbr\u003e  **Scopes:** `recording:read:admin` `recording:read`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "recording_get"
+  },
+  {
+    "description": "Cloud Recordings of past Zoom Meetings can be made [on-demand](https://support.zoom.us/hc/en-us/articles/360000488283-On-demand-Recordings). Users should be [registered](https://marketplace.zoom.us/docs/api-reference/zoom-api/cloud-recording/meetingrecordingregistrantcreate) to view these recordings.  Use this API to list registrants of **On-demand Cloud Recordings** of a past meeting.\u003cbr\u003e **Scopes:** `recording:read:admin`, `recording:read`.\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "meeting_recording_registrants"
+  },
+  {
+    "description": "Zoom allows users to recover recordings from trash for up to 30 days from the deletion date. Use this API to recover all deleted [Cloud Recordings](https://support.zoom.us/hc/en-us/articles/203741855-Cloud-Recording) of a specific meeting.\u003cbr\u003e\u003cbr\u003e **Scopes**: `recording:write:admin` `recording:write`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e **Prerequisites**:\u003cbr\u003e * A Pro user with Cloud Recording enabled.",
+    "name": "recording_status_update"
+  },
+  {
+    "description": "Delete a sprecific recording file from a meeting.\u003cbr\u003e\u003cbr\u003e **Scopes**: `recording:write:admin` `recording:write`\u003cbr\u003e  \u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`",
+    "name": "recording_delete_one"
+  },
+  {
+    "description": "Zoom allows users to recover recordings from trash for up to 30 days from the deletion date. Use this API to recover a single recording file from the meeting.\u003cbr\u003e **Scopes:** `recording:write:admin` `recording:write`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e",
+    "name": "recording_status_update_one"
+  },
+  {
+    "description": "Retrieve the sharing and recording details of participants from live or past meetings.\u003cbr\u003e **Scopes:** `dashboard_meetings:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisites:** \u003cbr\u003e * Business or a higher plan.",
+    "name": "dashboard_meeting_participant_share"
+  },
+  {
+    "description": "Retrieve the sharing and recording details of participants from live or past webinars. \u003cbr\u003e\u003cbr\u003e **Scopes:** `dashboard_webinars:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy` \u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Business, Education or API Plan with Webinar add-on.",
+    "name": "dashboard_webinar_participant_share"
+  },
+  {
+    "description": "**Note: This API has been deprecated and is no longer supported due to GCM encryption updates for security purposes.**  List files sent via in-meeting chat during a meeting. The in-meeting files are deleted after 24 hours of the meeting completion time.  \u003cbr\u003e\u003cbr\u003e **Scope:** `webinar:read`, `webinar:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e",
+    "name": "list_past_webinar_files"
+  },
+  {
+    "description": "Use this API to view [call recordings](https://support.zoom.us/hc/en-us/articles/360038521091#h_cbc9f2a3-e06c-4daa-83d4-ddbceef9c77b) from the call queue.\u003cbr\u003e\u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Pro or higher account with Zoom Phone license. * [Automatic call recordings](https://support.zoom.us/hc/en-us/articles/360033511872#h_fcb297bb-14e8-4094-91ca-dc61e1a18734) must be enabled in the Policy Settings for call queues. \u003cbr\u003e **Scope:** `phone:read:admin`\u003cbr\u003e **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "get_call_queue_recordings"
+  },
+  {
+    "description": "List [call recordings](https://support.zoom.us/hc/en-us/articles/360038521091-Accessing-and-sharing-call-recordings) of an account.\u003cbr\u003e  **Scopes:**\u003cbr\u003e * `phone:read:admin` `phone:write:admin`  **Prerequisties:** \u003cbr\u003e * Pro or higher account with Zoom Phone license. * Account owner or admin privileges.",
+    "name": "get_phone_recordings"
+  },
+  {
+    "description": "Retrieve a user\u0027s zoom [phone recordings](https://support.zoom.us/hc/en-us/articles/360021336671-Viewing-Call-History-and-Recordings). **Scopes:** `phone:read`, `phone:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e **Prerequisite:** 1. Business or Enterprise account 2. A Zoom Phone license",
+    "name": "phone_user_recordings"
+  },
+  {
+    "description": "Retrieve cloud recording usage report for a specified period. You can only get cloud recording reports that is one day ealier than the current date and for the most recent period of 6 months. The date gap between from and to dates should be smaller or equal to 30 days. \u003cbr\u003e **Prerequisites**\u003cbr\u003e * Pro or higher plan.\u003cbr\u003e **Scopes:** `report:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`",
+    "name": "report_cloud_recording"
+  },
+  {
+    "description": "When a user records a meeting or a webinar by choosing the **Record to the Cloud** option, the video, audio, and chat text are recorded in the Zoom cloud.   Use this API to list all [Cloud recordings](https://support.zoom.us/hc/en-us/articles/203741855-Cloud-Recording) of a user.\u003cbr\u003e \u003e To access a user\u0027s password protected cloud recording, add an \"access_token\" parameter to the download URL and provide either the [JWT](https://marketplace.zoom.us/docs/guides/getting-started/app-types/create-jwt-app) or the user\u0027s OAuth access token as the value of the \"access_token\" parameter.  \u003cbr\u003e  **Scopes:** `recording:read:admin` `recording:read`  \u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e **Prerequisites:**  * Pro or a higher plan. * Cloud Recording must be enabled on the user\u0027s account.",
+    "name": "recordings_list"
+  }
+]
+}

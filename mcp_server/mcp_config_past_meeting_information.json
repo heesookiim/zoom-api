@@ -1,0 +1,72 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "List total live or past meetings that occurred during a specified period of time. This overview will show if features such as audio, video, screen sharing, and recording were being used in the meeting. You can also see the license types of each user on your account.\u003cbr\u003e You can specify a monthly date range for the dashboard data using the `from` and `to` query parameters. The month should fall within the last six months.\u003cbr\u003e **Scopes:** `dashboard_meetings:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Resource-intensive`\u003cbr\u003e\u003cbr\u003e **Prerequisites:** \u003cbr\u003e * Business or a higher plan.\u003cbr\u003e\u003cbr\u003e",
+    "name": "dashboard_meetings"
+  },
+  {
+    "description": "Retrieve the sharing and recording details of participants from live or past meetings.\u003cbr\u003e **Scopes:** `dashboard_meetings:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisites:** \u003cbr\u003e * Business or a higher plan.",
+    "name": "dashboard_meeting_participant_share"
+  },
+  {
+    "description": "**Note: This API has been deprecated and is no longer supported due to GCM encryption updates for security purposes.** To learn about saving the in-meeting chat files via Zoom Client, refer to the [Saving in-meeting chat](https://support.zoom.us/hc/en-us/articles/115004792763-Saving-in-meeting-chat) guide.  List files sent via in-meeting chat during a meeting. The in-meeting files are deleted after 24 hours of the meeting completion time.  \u003cbr\u003e\u003cbr\u003e **Scope:** `meeting:read`, `meeting:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "list_past_meeting_files"
+  },
+  {
+    "description": "Get a list of ended meeting instances\u003cbr\u003e\u003cbr\u003e **Scopes:** `meeting:read:admin` `meeting:read`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "past_meetings"
+  },
+  {
+    "description": "[Polls](https://support.zoom.us/hc/en-us/articles/213756303-Polling-for-Meetings) allow the meeting host to survey attendees. Use this API to list poll results of a meeting.\u003cbr\u003e\u003cbr\u003e  **Scopes**: `meeting:read:admin`, `meeting:read`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium` \u003cbr\u003e **Prerequisites**:\u003cbr\u003e * Host user type must be **Pro**. * Meeting must be a scheduled meeting. Instant meetings do not have polling features enabled.",
+    "name": "list_past_meeting_polls"
+  },
+  {
+    "description": "Get details on a past meeting. \u003cbr\u003e\u003cbr\u003e **Scopes:** `meeting:read:admin` `meeting:read`   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light` \u003e **Note**: Please double encode your UUID when using this API if the UUID begins with a \u0027/\u0027or contains \u0027//\u0027 in it.",
+    "name": "past_meeting_details"
+  },
+  {
+    "description": "Retrieve information on participants from a past meeting. \u003cbr\u003e\u003cbr\u003e **Scopes:** `meeting:read:admin` `meeting:read`   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium` **Prerequisites:**\u003cbr\u003e * Paid account on a Pro or higher plan.  \u003cbr\u003e \u003cbr\u003e  **Note**: Please double encode your UUID when using this API if the UUID begins with a \u0027/\u0027or contains \u0027//\u0027 in it.",
+    "name": "past_meeting_participants"
+  },
+  {
+    "description": "**Note: This API has been deprecated and is no longer supported due to GCM encryption updates for security purposes.**  List files sent via in-meeting chat during a meeting. The in-meeting files are deleted after 24 hours of the meeting completion time.  \u003cbr\u003e\u003cbr\u003e **Scope:** `webinar:read`, `webinar:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e",
+    "name": "list_past_webinar_files"
+  },
+  {
+    "description": "List past webinar instances.\u003cbr\u003e\u003cbr\u003e **Scopes:** `webinar:read:admin` `webinar:read`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e",
+    "name": "past_webinars"
+  },
+  {
+    "description": "Get a detailed report for a past meeting. \u003cbr\u003e **Scopes:** `report:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Pro or a higher plan.\u003cbr\u003e",
+    "name": "report_meeting_details"
+  },
+  {
+    "description": "Get participant report for a past meeting.\u003cbr\u003e\u003cbr\u003e **Scopes:** `report:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Pro or a higher plan.\u003cbr\u003e",
+    "name": "report_meeting_participants"
+  },
+  {
+    "description": "Retrieve [report](https://support.zoom.us/hc/en-us/articles/216378603-Meeting-Reporting) on a past meeting for a specified period of time. The time range for the report is limited to a month and the month should fall under the past six months.  Meetings will only be returned in the response if the meeting has two or more unique participants.  \u003cbr\u003e\u003cbr\u003e **Scopes:** `report:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Pro or higher plan.",
+    "name": "report_meetings"
+  },
+  {
+    "description": "List all the meetings that were scheduled for a user (meeting host). This API only supports scheduled meetings and thus, details on instant meetings are not returned via this API.\u003cbr\u003e\u003cbr\u003e **Scopes:** `meeting:read:admin` `meeting:read`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "meetings"
+  },
+  {
+    "description": "When a user records a meeting or a webinar by choosing the **Record to the Cloud** option, the video, audio, and chat text are recorded in the Zoom cloud.   Use this API to list all [Cloud recordings](https://support.zoom.us/hc/en-us/articles/203741855-Cloud-Recording) of a user.\u003cbr\u003e \u003e To access a user\u0027s password protected cloud recording, add an \"access_token\" parameter to the download URL and provide either the [JWT](https://marketplace.zoom.us/docs/guides/getting-started/app-types/create-jwt-app) or the user\u0027s OAuth access token as the value of the \"access_token\" parameter.  \u003cbr\u003e  **Scopes:** `recording:read:admin` `recording:read`  \u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e **Prerequisites:**  * Pro or a higher plan. * Cloud Recording must be enabled on the user\u0027s account.",
+    "name": "recordings_list"
+  }
+]
+}

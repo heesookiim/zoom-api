@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Retrieve IM Chat sessions for a specified period of time. \u003caside\u003eNote: This API only supports Oauth2.\u003c/aside\u003e\u003cbr\u003e   **Scopes:** `imchat:read, imchat:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`    Please see our [announcements page related to this deprecation](https://marketplace.zoom.us/docs/guides/stay-up-to-date/announcements#im-api-notice).",
+    "name": "im_chat_sessions"
+  },
+  {
+    "description": "Retrieve IM chat messages for a specified period of time. \u003caside\u003eNote: This API only supports oauth2.\u003c/aside\u003e\u003cbr\u003e\u003cbr\u003e  **Scopes:** `imchat:read`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e   Please see our [announcements page related to this deprecation](https://marketplace.zoom.us/docs/guides/stay-up-to-date/announcements#im-api-notice).",
+    "name": "im_chat_messages"
+  }
+]
+}

@@ -1,0 +1,36 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "[Tracking fields](https://support.zoom.us/hc/en-us/articles/115000293426-Scheduling-Tracking-Fields) allow you to analyze usage by various fields within an organization.\u003cbr\u003e Use this API to list all the tracking fields on your Zoom account.\u003cbr\u003e\u003cbr\u003e **Scopes:** `trackingfield:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`\u003cbr\u003e **Prerequisites:** * Business, Education, API or higher plan",
+    "name": "trackingfield_list"
+  },
+  {
+    "description": "[Tracking fields](https://support.zoom.us/hc/en-us/articles/115000293426-Scheduling-Tracking-Fields) allow you to analyze usage by various fields within an organization.\u003cbr\u003e Use this API to create a new tracking field.\u003cbr\u003e\u003cbr\u003e **Scope:** `trackingfield:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e **Prerequisites:** * Business, Education, API or higher plan",
+    "name": "trackingfield_create"
+  },
+  {
+    "description": "[Tracking fields](https://support.zoom.us/hc/en-us/articles/115000293426-Scheduling-Tracking-Fields) allow you to analyze usage by various fields within an organization.\u003cbr\u003e Use this API to delete a tracking field.\u003cbr\u003e\u003cbr\u003e **Scope:** `trackingfield:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e **Prerequisites:** * Business, Education, API or higher plan",
+    "name": "trackingfield_delete"
+  },
+  {
+    "description": "[Tracking fields](https://support.zoom.us/hc/en-us/articles/115000293426-Scheduling-Tracking-Fields) allow you to analyze usage by various fields within an organization.\u003cbr\u003e\u003cbr\u003e When scheduling a meeting, the tracking field will be included in the meeting options.\u003cbr\u003eUse this API to get information on a tracking field.\u003cbr\u003e\u003cbr\u003e **Scopes:** `trackingfield:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e **Prerequisites:** * Business, Education, API or higher plan",
+    "name": "trackingfield_get"
+  },
+  {
+    "description": "[Tracking fields](https://support.zoom.us/hc/en-us/articles/115000293426-Scheduling-Tracking-Fields) allow you to analyze usage by various fields within an organization.\u003cbr\u003e Use this API to update a tracking field.\u003cbr\u003e\u003cbr\u003e **Scope:** `trackingfield:write:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e **Prerequisites:** * Business, Education, API or higher plan",
+    "name": "trackingfield_update"
+  }
+]
+}

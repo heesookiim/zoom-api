@@ -1,0 +1,40 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Retrieve [call logs](https://support.zoom.us/hc/en-us/articles/360021114452-Viewing-Call-Logs) for an account.   **Scopes**: `phone:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisite:**\u003cbr\u003e 1. Business or Enterprise account\u003cbr\u003e 2. A Zoom Phone license\u003cbr\u003e 3. Account Owner and a [role](https://support.zoom.us/hc/en-us/articles/115001078646-Role-Based-Access-Control) with Zoom Phone Management\u003cbr\u003e",
+    "name": "account_call_logs"
+  },
+  {
+    "description": "Use this API to view [call recordings](https://support.zoom.us/hc/en-us/articles/360038521091#h_cbc9f2a3-e06c-4daa-83d4-ddbceef9c77b) from the call queue.\u003cbr\u003e\u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Pro or higher account with Zoom Phone license. * [Automatic call recordings](https://support.zoom.us/hc/en-us/articles/360033511872#h_fcb297bb-14e8-4094-91ca-dc61e1a18734) must be enabled in the Policy Settings for call queues. \u003cbr\u003e **Scope:** `phone:read:admin`\u003cbr\u003e **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Medium`",
+    "name": "get_call_queue_recordings"
+  },
+  {
+    "description": "Call logs provide a record of all incoming and outgoing calls over Zoom Phone in an account.   Use this API to list monthly call logs metrics. You can use query parameters to filter the response by date, site and MOS(Mean Opinion Score) of the call.   **Prerequisites:** * Business, or Education account * Zoom Phone license \u003cbr\u003e\u003cbr\u003e  **Scopes:** `phone:read:admin`, `phone:write:admin`\u003cbr\u003e **Rate Limit Label:** `Heavy`",
+    "name": "list_call_logs_metrics"
+  },
+  {
+    "description": "Call logs provide a record of all incoming and outgoing calls over Zoom Phone in an account.   Use this API to list call log details of a specific call.   **Prerequisites:** * Business, or Education account * Zoom Phone license \u003cbr\u003e\u003cbr\u003e  **Scopes:** `phone:read:admin`, `phone:write:admin`\u003cbr\u003e **Rate Limit Label:** `Light`",
+    "name": "get_call_log_metrics_details"
+  },
+  {
+    "description": "List [call recordings](https://support.zoom.us/hc/en-us/articles/360038521091-Accessing-and-sharing-call-recordings) of an account.\u003cbr\u003e  **Scopes:**\u003cbr\u003e * `phone:read:admin` `phone:write:admin`  **Prerequisties:** \u003cbr\u003e * Pro or higher account with Zoom Phone license. * Account owner or admin privileges.",
+    "name": "get_phone_recordings"
+  },
+  {
+    "description": "Retrieve a [zoom phone](https://support.zoom.us/hc/en-us/articles/360001297663-Quickstart-Guide-for-Zoom-Phone-Administrators) user\u0027s call logs.  **Scopes:** `phone:read`, `phone:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisite:**  1. Business or Enterprise account 2. A Zoom Phone license",
+    "name": "phone_user_call_logs"
+  }
+]
+}

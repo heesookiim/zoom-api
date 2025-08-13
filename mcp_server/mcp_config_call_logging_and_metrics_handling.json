@@ -1,0 +1,48 @@
+{
+  "server": {
+    "url": "https://api.zoom.us/v2"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "in": "header"
+    },
+    "type": "apiKey",
+    "value": "API_KEY"
+  }
+],
+  "operations": [
+  {
+    "description": "Retrieve [call logs](https://support.zoom.us/hc/en-us/articles/360021114452-Viewing-Call-Logs) for an account.   **Scopes**: `phone:read:admin`\u003cbr\u003e  **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisite:**\u003cbr\u003e 1. Business or Enterprise account\u003cbr\u003e 2. A Zoom Phone license\u003cbr\u003e 3. Account Owner and a [role](https://support.zoom.us/hc/en-us/articles/115001078646-Role-Based-Access-Control) with Zoom Phone Management\u003cbr\u003e",
+    "name": "account_call_logs"
+  },
+  {
+    "description": "Call logs provide a record of all incoming and outgoing calls over Zoom Phone in an account.   Use this API to list monthly call logs metrics. You can use query parameters to filter the response by date, site and MOS(Mean Opinion Score) of the call.   **Prerequisites:** * Business, or Education account * Zoom Phone license \u003cbr\u003e\u003cbr\u003e  **Scopes:** `phone:read:admin`, `phone:write:admin`\u003cbr\u003e **Rate Limit Label:** `Heavy`",
+    "name": "list_call_logs_metrics"
+  },
+  {
+    "description": "Get call quality of service(QoS) data for a call made or received by a Zoom phone user in the account.   **Prerequisites:** * Business, or Education account * Zoom Phone license \u003cbr\u003e\u003cbr\u003e **Scopes:** `phone:read:admin`, `phone:write:admin`\u003cbr\u003e **Rate Limit Label:** `Light`",
+    "name": "get_call_qo_s"
+  },
+  {
+    "description": "Call logs provide a record of all incoming and outgoing calls over Zoom Phone in an account.   Use this API to list call log details of a specific call.   **Prerequisites:** * Business, or Education account * Zoom Phone license \u003cbr\u003e\u003cbr\u003e  **Scopes:** `phone:read:admin`, `phone:write:admin`\u003cbr\u003e **Rate Limit Label:** `Light`",
+    "name": "get_call_log_metrics_details"
+  },
+  {
+    "description": "Retrieve a [zoom phone](https://support.zoom.us/hc/en-us/articles/360001297663-Quickstart-Guide-for-Zoom-Phone-Administrators) user\u0027s call logs.  **Scopes:** `phone:read`, `phone:read:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisite:**  1. Business or Enterprise account 2. A Zoom Phone license",
+    "name": "phone_user_call_logs"
+  },
+  {
+    "description": "Delete a user\u0027s [call log](https://support.zoom.us/hc/en-us/articles/360021114452-Viewing-and-identifying-logs).  **Scopes:** `phone:write`, `phone:write:admin`\u003cbr\u003e   **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Light`\u003cbr\u003e  **Prerequisites:**  1. User must belong to a Business or an Enterprise account. 2. User must hold a Zoom Phone license.",
+    "name": "delete_call_log"
+  },
+  {
+    "description": "The [Operations Logs](https://support.zoom.us/hc/en-us/articles/360032748331-Operation-Logs) report allows you to audit admin and user activity, such as adding a new user, changing account settings, and deleting recordings.\u003cbr\u003e Use this API to retrieve operation logs report for a specified period of time.\u003cbr\u003e **Scopes:** `report:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e **Prerequisites:**\u003cbr\u003e * Pro or higher plan.",
+    "name": "report_operation_logs"
+  },
+  {
+    "description": "The [telephone report](https://support.zoom.us/hc/en-us/articles/206514816-Telephone-reports) allows you to view who dialed into meetings via phone (Audio Conferencing or SIP Connected Audio) and which number they dialed into and other details. Use this API to get telephone report for a specified period of time.  **Scopes:** `report:read:admin`\u003cbr\u003e    **[Rate Limit Label](https://marketplace.zoom.us/docs/api-reference/rate-limits#rate-limits):** `Heavy`\u003cbr\u003e**Prerequisites:**\u003cbr\u003e * Pro or higher plan.",
+    "name": "report_telephone"
+  }
+]
+}
